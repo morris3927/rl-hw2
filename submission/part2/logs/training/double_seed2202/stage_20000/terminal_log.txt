@@ -1,0 +1,5 @@
+{"step": 5000, "elapsed_seconds": 79.7264461228624, "transitions_per_second": 62.714447252480724, "epsilon": 0.9208333333333334, "episodes": 21, "recent_success_rate": 0.0, "recent_reward": -372.70707484297276, "loss": 1.09576911076571, "mean_q": -0.787013744965001}
+{"step": 10000, "elapsed_seconds": 154.13430535420775, "transitions_per_second": 64.87848358624342, "epsilon": 0.8416666666666667, "episodes": 40, "recent_success_rate": 0.0, "recent_reward": -350.3968351209262, "loss": 0.8622754199597985, "mean_q": -1.4061460010051727}
+{"step": 15000, "elapsed_seconds": 228.55862192530185, "transitions_per_second": 65.62867711419061, "epsilon": 0.7625, "episodes": 59, "recent_success_rate": 0.0, "recent_reward": -301.877044848504, "loss": 0.5687202641632408, "mean_q": -2.3375524881362915}
+{"step": 20000, "elapsed_seconds": 302.49019341450185, "transitions_per_second": 66.1178459183767, "epsilon": 0.6833333333333333, "episodes": 76, "recent_success_rate": 0.0, "recent_reward": -262.02265419660876, "loss": 0.45642712258342655, "mean_q": -3.038451292228699}
+{"finished_steps": 20000, "episodes": 76, "wall_seconds": 302.54917438328266}

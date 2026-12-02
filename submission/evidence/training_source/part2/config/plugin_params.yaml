@@ -1,0 +1,4 @@
+# Record only. Simulator reads nsysu_drone_bringup/config/drone.yaml at launch.
+motionSmallNoise: 0.05
+motionDriftNoise: 0.10
+motionDriftNoiseTime: 5.0

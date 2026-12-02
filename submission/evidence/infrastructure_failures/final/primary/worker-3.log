@@ -1,0 +1,20 @@
+{"episode": 3, "reward": 661.8732753233626, "success": true, "steps": 300, "failure": null, "final_distance": 0.060451420488020026, "heading_error": 0.028368331942663527, "goal": "[4.8087074290283605, -2.343161300825513, 2.5432856878017494, -0.29538242868441955]", "running_success_rate": 1.0}
+{"episode": 11, "reward": 1089.7010319154638, "success": true, "steps": 300, "failure": null, "final_distance": 0.015949094191671603, "heading_error": 0.01929567184332237, "goal": "[-1.617005796267712, -0.7968563460056819, 1.0205677124853205, 2.517457702302873]", "running_success_rate": 1.0}
+{"episode": 19, "reward": 1099.1233398764466, "success": true, "steps": 300, "failure": null, "final_distance": 0.055653884038436296, "heading_error": 0.04232051143959703, "goal": "[1.4986069981744974, -1.656216144273305, 1.9259828945443414, -0.3050767383047397]", "running_success_rate": 1.0}
+{"episode": 27, "reward": 1030.8942806366208, "success": true, "steps": 300, "failure": null, "final_distance": 0.031045524624904324, "heading_error": 0.04606808696956488, "goal": "[3.111406547362485, -1.0891658873273844, 1.6597051584457931, -1.496942369709896]", "running_success_rate": 1.0}
+{"episode": 35, "reward": 1036.8133907295116, "success": true, "steps": 300, "failure": null, "final_distance": 0.06103902684688401, "heading_error": 0.02284361295296744, "goal": "[-1.4480099007211251, -2.582742804869776, 1.1225942112782958, 1.9805827691120932]", "running_success_rate": 1.0}
+Traceback (most recent call last):
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/test.py", line 95, in <module>
+    main()
+    ~~~~^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/test.py", line 65, in main
+    obs, value, terminated, truncated, info = env.step(action)
+                                              ~~~~~~~~^^^^^^^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/drone_env.py", line 51, in step
+    return self.step_command(ACTIONS[int(action)])
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/drone_env.py", line 59, in step_command
+    duration = self.bridge.control_step(command)
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/ros_bridge.py", line 105, in control_step
+    raise RuntimeError('Stale pose or odometry; simulator may have stopped')
+RuntimeError: Stale pose or odometry; simulator may have stopped

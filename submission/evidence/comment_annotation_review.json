@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-23",
+  "status": "passed",
+  "scope": "Chinese comments and expanded reading guide",
+  "python_ast_unchanged": true,
+  "files": [
+    {
+      "file": "part2/task.py",
+      "ast_unchanged": true,
+      "before_sha256": "8cc31425f1a2f8ce5c1c1bda0c8af88ac661706f755c53812f3fd24a440ff021",
+      "after_sha256": "1633b77b5fd09e795ea0ca55640f3eab5f46ec52d9112eaf7f713c1f89c00bb3"
+    },
+    {
+      "file": "part2/ros_bridge.py",
+      "ast_unchanged": true,
+      "before_sha256": "facce668a152c64e55a1b208c2691e4ee1efc58144c5f18dc75f910e90fc707a",
+      "after_sha256": "a1a15a0bf7a79f388b1d12213546a482ee33de60a0dee8201cb0e3c45f239267"
+    },
+    {
+      "file": "part2/drone_env.py",
+      "ast_unchanged": true,
+      "before_sha256": "26b17407aa0f47d5b89c0a6fd6a862406b92f5ecc1171812aa1f44a406ba5d79",
+      "after_sha256": "b2c59007dd4617ddfa818937e6761e418e11810a1134b90ffa50ad8810a8a208"
+    },
+    {
+      "file": "part2/agent.py",
+      "ast_unchanged": true,
+      "before_sha256": "20c0d7dbdf92c077f4dab889a24ddd564e7bb49a05b54b70a626a2eff0d050bc",
+      "after_sha256": "394431feb74cf168d0bae55bc6c5abba5fc10ce8e4cf2ade5113e5455623412a"
+    },
+    {
+      "file": "part2/train.py",
+      "ast_unchanged": true,
+      "before_sha256": "37921e87bba192dc5517fd89d637fcd79a8d1f59ebc869f281641309ee32e315",
+      "after_sha256": "e004b0ab985c00a6ff4131307bdba8d1f1c10f8feb406c31698489825dbe1ec0"
+    },
+    {
+      "file": "part2/test.py",
+      "ast_unchanged": true,
+      "before_sha256": "2686cf81f7a87265ed385a0e6f0e0918ce9512b35d83abe9ce5c7cc5f06f9232",
+      "after_sha256": "ef98c9eca61a8f8261632bde44455388a513ec7f64723363b3ecdb06e5293c5d"
+    },
+    {
+      "file": "part2/worker.py",
+      "ast_unchanged": true,
+      "before_sha256": "9c2bc1578b910dafdbef82bef4412234060c16168f8ac5bcb57076d7f6840c96",
+      "after_sha256": "39a47b1330ff7d66e0206fa924c0ec87f4f6aa78ce7e3930739c9a751e47bc21"
+    },
+    {
+      "file": "part1/run_baseline.py",
+      "ast_unchanged": true,
+      "before_sha256": "49fb017a0ddc020d870e19d608fa8b8f7bc2362e76758116bd212cdc5ee119c6",
+      "after_sha256": "54850f069b03b7fe40924bb397785069282a694b2b97d812b9147266b7ea7f7c"
+    },
+    {
+      "file": "part1/fly_straight.py",
+      "ast_unchanged": true,
+      "before_sha256": "24d1bcb9d39d41359fe65b873f62767c6b9f379c2fbc33b81a41b1134d8ffdb8",
+      "after_sha256": "4afeedd89064c34388cd7c74168744ca8e8bbe9482c685b8d2e086595a848587"
+    },
+    {
+      "file": "test.py",
+      "ast_unchanged": true,
+      "before_sha256": "38a42e2fb69f5ad9e65a1e4f8928ca8ab93866ad47a2d15cb58b69c008540889",
+      "after_sha256": "c614bd207cc82b219b9328f1da685b38f1c0968e8d76a4ce2017baaef6c9b856"
+    }
+  ],
+  "previous_payload_unchanged_except": [
+    "READING_GUIDE.md",
+    "SOURCE_CHANGES.md",
+    "part1/fly_straight.py",
+    "part1/run_baseline.py",
+    "part2/agent.py",
+    "part2/drone_env.py",
+    "part2/ros_bridge.py",
+    "part2/task.py",
+    "part2/test.py",
+    "part2/train.py",
+    "part2/worker.py",
+    "test.py"
+  ],
+  "historical_training_source_unchanged": true,
+  "model_report_and_experiment_records_unchanged": true
+}

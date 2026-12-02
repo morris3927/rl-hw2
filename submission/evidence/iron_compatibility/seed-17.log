@@ -1,0 +1,5 @@
+[WARN] [1794477307.566014929] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1794477307.566098619] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+{"episode": 0, "reward": 954.4846074908913, "success": true, "steps": 300, "failure": null, "final_distance": 0.0536546795255766, "heading_error": 0.01959879661605468, "goal": "[3.7605983423832123, -1.7122152706471443, 2.1154890947313842, -0.8288781722573249]", "infrastructure_retries": 0, "running_success_rate": 1.0}
+{"episode": 1, "reward": 1125.615272950001, "success": true, "steps": 300, "failure": null, "final_distance": 0.07925063472124073, "heading_error": 0.02766020606604558, "goal": "[-1.2804642915058526, 0.08659230071358781, 1.8563289981872169, 0.6995893833764972]", "infrastructure_retries": 0, "running_success_rate": 1.0}
+{"episodes": 2, "seed": 17, "controller": "model", "success_rate": 1.0, "infrastructure_retry_count": 0, "mean_episode_reward": 1040.0499402204462}

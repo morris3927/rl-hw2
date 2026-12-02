@@ -1,0 +1,8 @@
+{
+  "episodes": 100,
+  "seed": 90001,
+  "controller": "model",
+  "success_rate": 0.92,
+  "infrastructure_retry_count": 0,
+  "mean_episode_reward": 871.3822358941087
+}

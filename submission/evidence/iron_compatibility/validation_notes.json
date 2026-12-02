@@ -1,0 +1,32 @@
+{
+  "valid_evaluation": {
+    "episodes": 100,
+    "seed": 90001,
+    "controller": "model",
+    "success_rate": 0.92,
+    "infrastructure_retry_count": 0,
+    "mean_episode_reward": 871.3822358941087
+  },
+  "matched_target_evaluation": {
+    "episodes": 100,
+    "seed": 70001,
+    "ros": "iron",
+    "evaluation": "matched target sequence, parallel",
+    "success_rate": 0.99,
+    "mean_episode_reward": 988.1330783789526,
+    "infrastructure_retry_count": 0
+  },
+  "second_seed_smoke": {
+    "episodes": 2,
+    "seed": 17,
+    "controller": "model",
+    "success_rate": 1.0,
+    "infrastructure_retry_count": 0,
+    "mean_episode_reward": 1040.0499402204462
+  },
+  "excluded_setup_checks": [
+    "missing gazebo_ros/worlds/empty.world",
+    "missing ground_plane/sun model search path"
+  ],
+  "explanation": "These startup diagnostics had no valid ground plane and are not task evaluations. No model weights or policy/reward were adjusted in response. Corrected world XML matches the original obstacle-free sun/ground-plane world. Normal policy failures in valid runs remain counted."
+}

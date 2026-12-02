@@ -1,0 +1,183 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-12-08-58-16-064020-hdatanode6-540
+[INFO] [launch]: Default logging verbosity is set to INFO
+namespace:  /simple_drone
+[INFO] [robot_state_publisher-1]: process started with pid [544]
+[INFO] [joint_state_publisher-2]: process started with pid [546]
+[INFO] [gzserver-3]: process started with pid [548]
+[INFO] [spawn_drone-4]: process started with pid [550]
+[INFO] [static_transform_publisher-5]: process started with pid [552]
+[robot_state_publisher-1] [WARN] [1794473897.114003355] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[robot_state_publisher-1] [WARN] [1794473897.114032991] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[static_transform_publisher-5] [WARN] [1794473897.123229012] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[static_transform_publisher-5] [WARN] [1794473897.123261507] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[static_transform_publisher-5] [WARN] [1794473897.123946770] []: Old-style arguments are deprecated; see --help for new-style arguments
+[robot_state_publisher-1] [INFO] [1794473897.440247489] [simple_drone.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1794473897.440387752] [simple_drone.robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1794473897.440405439] [simple_drone.robot_state_publisher]: got segment bottom_cam_link
+[robot_state_publisher-1] [INFO] [1794473897.440417052] [simple_drone.robot_state_publisher]: got segment front_cam_link
+[robot_state_publisher-1] [INFO] [1794473897.440428182] [simple_drone.robot_state_publisher]: got segment sonar_link
+[static_transform_publisher-5] [INFO] [1794473897.443072792] [static_transform_publisher_KL04e1AXhCOpLGvY]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'world' to '/simple_drone/odom'
+[spawn_drone-4] [WARN] [1794473897.488891684] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[spawn_drone-4] [WARN] [1794473897.488914765] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[joint_state_publisher-2] [WARN] [1794473897.538520742] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[joint_state_publisher-2] [WARN] [1794473897.538544842] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[gzserver-3] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-3] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-3] Released under the Apache 2 License.
+[gzserver-3] http://gazebosim.org
+[gzserver-3] 
+[joint_state_publisher-2] [INFO] [1794473897.851377305] [simple_drone.joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+[gzserver-3] [WARN] [1794473898.279583631] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[gzserver-3] [WARN] [1794473898.279694814] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[gzserver-3] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-3] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11690[0m[1;32m
+[gzserver-3] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m<HOST_IP>[0m[1;32m
+[gzserver-3] [1;31m[Err] [RenderEngine.cc:749] [0m[1;31mCan't open display: [0m[1;31m[0m[1;31m
+[gzserver-3] [0m[1;33m[Wrn] [RenderEngine.cc:89] [0m[1;33mUnable to create X window. Rendering will be disabled
+[gzserver-3] [0m[1;33m[Wrn] [RenderEngine.cc:292] [0m[1;33mCannot initialize render engine since [0m[1;33mrender path type is NONE. Ignore this warning if[0m[1;33mrendering has been turned off on purpose.
+[gzserver-3] [0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m"/opt/ros/iron/share/gazebo_ros/worlds/empty.world"[0m[1;33m] [[0m[1;33m/opt/ros/iron/share/gazebo_ros/worlds/empty.world[0m[1;33m][0m[1;33m
+[gzserver-3] [0m[1;33m[0m[1;33m[0m[1;31m[Err] [Server.cc:472] [0m[1;31mCould not open file[[0m[1;31m/opt/ros/iron/share/gazebo_ros/worlds/empty.world[0m[1;31m]
+[gzserver-3] [0m[1;33m[Wrn] [Server.cc:381] [0m[1;33mFalling back on worlds/empty.world
+[gzserver-3] [0m[1;33m[Wrn] [ModelDatabase.cc:340] [0m[1;33mGetting models from[[0m[1;33m/[0m[1;33m]. This may take a few seconds.
+[gzserver-3] [0m[1;33m[Wrn] [ModelDatabase.cc:212] [0m[1;33mUnable to connect to model database using [[0m[1;33m//database.config[0m[1;33m]. Only locally installed models will be available.
+[gzserver-3] [0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://sun[0m[1;33m][0m[1;33m
+[gzserver-3] [0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://sun[0m[1;33m][0m[1;33m
+[gzserver-3] [0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [ModelDatabase.cc:340] [0m[1;33mGetting models from[[0m[1;33m/[0m[1;33m]. This may take a few seconds.
+[gzserver-3] [0m[1;33m[Wrn] [ModelDatabase.cc:212] [0m[1;33mUnable to connect to model database using [[0m[1;33m//database.config[0m[1;33m]. Only locally installed models will be available.
+[gzserver-3] [0m[1;33m[Wrn] [FuelModelDatabase.cc:313] [0m[1;33mURI not supported by Fuel [[0m[1;33mmodel://ground_plane[0m[1;33m][0m[1;33m
+[gzserver-3] [0m[1;33m[0m[1;33m[0m[1;33m[Wrn] [SystemPaths.cc:459] [0m[1;33mFile or path does not exist [[0m[1;33m""[0m[1;33m] [[0m[1;33mmodel://ground_plane[0m[1;33m][0m[1;33m
+[gzserver-3] [0m[1;33m[0m[1;33m[0mError Code 12 Msg: Unable to find uri[model://sun]
+[gzserver-3] Error Code 12 Msg: Unable to find uri[model://ground_plane]
+[spawn_drone-4] [INFO] [1794473898.961234640] [spawn_drone]: service not available, waiting again...
+[gzserver-3] ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+[gzserver-3] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+[gzserver-3] ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+[gzserver-3] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+[gzserver-3] ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+[gzserver-3] ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+[gzserver-3] ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+[gzserver-3] ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+[gzserver-3] AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+[gzserver-3] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/usr/share/gazebo-11/worlds/empty.world[0m[1;32m][0m[1;32m
+[gzserver-3] [1;31m[Err] [OpenAL.cc:84] [0m[1;31mUnable to open audio device[[0m[1;31mdefault[0m[1;31m]
+[gzserver-3]  Audio will be disabled.
+[spawn_drone-4] [INFO] [1794473899.963756705] [spawn_drone]: service not available, waiting again...
+[gzserver-3] [0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0m[1;31m[Err] [Sensor.cc:510] [0m[1;31mGet noise index not valid[0m[1;31m
+[gzserver-3] [0m[1;31m[0m[1;31m[0mTopic [default//simple_drone/base_footprint/down_camera/image] is not valid.
+[gzserver-3] [INFO] [1794473900.734441708] [simple_drone.collision_plugin]: Publishing contact states to [/simple_drone/bumper_states]
+[gzserver-3] [1;31m[Err] [CameraSensor.cc:125] [0m[1;31mUnable to create CameraSensor. Rendering is disabled.
+[gzserver-3] [0mTopic [default//simple_drone/base_footprint/front_camera/image] is not valid.
+[gzserver-3] [1;31m[Err] [CameraSensor.cc:125] [0m[1;31mUnable to create CameraSensor. Rendering is disabled.
+[spawn_drone-4] [INFO] [1794473900.757039946] [spawn_drone]: Result True SpawnEntity: Successfully spawned entity [/simple_drone]
+[gzserver-3] [0m[INFO] [1794473900.960357450] [simple_drone.simple_drone]: The drone plugin is loading!
+[gzserver-3] [INFO] [1794473900.961106835] [simple_drone.simple_drone]: pub_odom: 1
+[gzserver-3] [INFO] [1794473900.961203852] [simple_drone.simple_drone]: Using following parameters: 
+[gzserver-3] 		link_name: base_footprint,
+[gzserver-3] 		max_force: 30,
+[gzserver-3] 		motion_small_noise: 0.05,
+[gzserver-3] 		motion_drift_noise: 0.1,
+[gzserver-3] 		motion_drift_noise_time: 5
+[INFO] [spawn_drone-4]: process has finished cleanly [pid 550]
+[gzserver-3] [INFO] [1794473900.985286135] [simple_drone.simple_drone]: Using the PID parameters: 
+[gzserver-3] 	Roll Pitch:
+[gzserver-3] 		kP: 10, kI: 0,kD: 5, Limit: 0.5, Time Constant: 0
+[gzserver-3] 	Yaw:
+[gzserver-3] 		kP: 2, kI: 0,kD: 1, Limit: 1.5, Time Constant: 0
+[gzserver-3] 	Velocity X:
+[gzserver-3] 		kP: 5, kI: 0,kD: 2.3, Limit: 2, Time Constant: 0
+[gzserver-3] 	Velocity Y:
+[gzserver-3] 		kP: 5, kI: 0,kD: 2.3, Limit: 2, Time Constant: 0
+[gzserver-3] 	Velocity Z:
+[gzserver-3] 		kP: 5, kI: 0,kD: 1, Limit: -1, Time Constant: 0
+[gzserver-3] 	Position XY:
+[gzserver-3] 		kP: 1.1, kI: 0,kD: 0, Limit: 5, Time Constant: 0
+[gzserver-3] 	Position Z:
+[gzserver-3] 		kP: 1, kI: 0,kD: 0.2, Limit: -1, Time Constant: 0
+[gzserver-3] [INFO] [1794473900.985436856] [simple_drone.simple_drone]: The drone plugin finished loading!
+[gzserver-3] [INFO] [1794473901.242190566] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473901.742292382] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] [0m[1;32m[0m[1;32m[0mEntering flying model!
+[gzserver-3] [INFO] [1794473903.047274795] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473904.101403316] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473904.601873701] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473905.908828627] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473906.962417931] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473907.462674076] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473908.768727097] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473909.826638859] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473910.327276777] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473911.635214170] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473912.689137097] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473913.189432369] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473914.495421748] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473915.550374587] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473916.050721902] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473917.356945708] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473918.411949988] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473918.912783043] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473920.220564276] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473921.275455289] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473921.776041599] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473923.084440406] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473924.138403581] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473924.639132877] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473925.947430559] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473927.000199313] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473927.500456314] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473928.807623819] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473929.861484228] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473930.362673462] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473931.670248638] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473932.724884793] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473933.225755764] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473934.533346900] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473935.589433124] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473936.089633786] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473937.394873025] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473938.449110767] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473938.949718900] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473940.258233647] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473941.311294792] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473941.811778438] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473943.119437013] [simple_drone.simple_drone]: Quadrotor lands!!
+[gzserver-3] Landed!
+[gzserver-3] [INFO] [1794473944.173449138] [simple_drone.simple_drone]: Reset quadrotor!!
+[gzserver-3] [INFO] [1794473944.673840862] [simple_drone.simple_drone]: Quadrotor takes off!!
+[gzserver-3] Entering flying model!
+[gzserver-3] [INFO] [1794473945.979863418] [simple_drone.simple_drone]: Quadrotor lands!!

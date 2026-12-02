@@ -1,0 +1,31 @@
+{
+  "steps": 300000,
+  "envs": 8,
+  "domain_start": 80,
+  "seed": 1101,
+  "device": "cuda:0",
+  "checkpoint_every": 5000,
+  "epsilon_steps": 60000,
+  "algorithm": "double",
+  "reward_version": "safe",
+  "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-100000/attempt-0/models/resume.pth",
+  "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0",
+  "agent": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "batch_size": 256,
+    "buffer_size": 200000,
+    "warmup_steps": 2000,
+    "train_every": 4,
+    "target_every": 1000,
+    "epsilon_steps": 60000,
+    "epsilon_min": 0.05,
+    "hidden_size": 256,
+    "double_dqn": true
+  },
+  "python": "3.14.10",
+  "torch": "2.10.0+cu128",
+  "numpy": "2.5.4",
+  "cuda_available": true,
+  "note": "Resuming does not restore simulator states"
+}

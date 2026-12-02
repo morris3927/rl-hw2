@@ -1,0 +1,12 @@
+test_body_to_heading_removes_roll_pitch_but_preserves_commands (test_core.CoreTests) ... ok
+test_checkpoint_restores_replay_optimizer_and_rng (test_core.CoreTests) ... ok
+test_ddqn_selects_online_and_evaluates_target (test_core.CoreTests) ... ok
+test_evaluation_retries_transport_but_keeps_a_real_policy_failure (test_core.CoreTests) ... ok
+test_failure_is_terminal_and_cost_closes_early_exit_loophole (test_core.CoreTests) ... ok
+test_seed_controls_goal_positions_and_headings (test_core.CoreTests) ... ok
+test_success_only_after_full_horizon_and_all_final_30_steps (test_core.CoreTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.130s
+
+OK

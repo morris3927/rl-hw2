@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# 密鑰與環境設定
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# 課程提供的 starter（本身是 NSYSU-ARL/Assignment2 的 git clone，有自己的 .git）
+starter/
+
+# 原始實驗 campaign 備份（約 1.2 GB，精簡後的結果已在 submission/）
+experiments/
+
+# 繳交用壓縮檔（內容就是 submission/）
+*.zip
+*.zip.sha256
+
+# 論文與課程 PDF（有版權；文獻筆記在 research/LITERATURE_NOTES.md）
+research/*.pdf
+HW2_Quadrotor_RL_V2.pdf
+CSE727 HW2 Errata and Clarifications.pdf
+
+# 每局逐步軌跡（每組約 30 MB，評估 summary 和 episodes.csv 已足夠）
+**/trajectories/
+
+# LaTeX 編譯產物（正式 PDF 保留）
+submission/report.log
+*.aux
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls

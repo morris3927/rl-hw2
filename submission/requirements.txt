@@ -1,0 +1,8 @@
+# Actual ROS/Gazebo installation is provided by Ubuntu ROS or the native Conda snapshot.
+torch==2.6.0
+numpy==2.2.6
+gymnasium==1.2.3
+matplotlib==3.10.8
+pypdf==5.6.1
+# Evaluation: Ubuntu 22.04 / ROS 2 Iron / Python 3.10.
+# Original training versions are recorded separately in environment/.

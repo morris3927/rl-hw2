@@ -1,0 +1,11 @@
+FROM docker.io/library/ros:iron-ros-base-jammy
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential cmake pkg-config python3-pip python3-colcon-common-extensions \
+    gazebo libgazebo-dev ros-iron-gazebo-ros-pkgs ros-iron-xacro \
+    ros-iron-robot-state-publisher ros-iron-joint-state-publisher && \
+    rm -rf /var/lib/apt/lists/*
+RUN python3 -m pip install --no-cache-dir torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu && \
+    python3 -m pip install --no-cache-dir numpy==2.2.6 gymnasium==1.2.3 matplotlib==3.10.8
+WORKDIR /work
+CMD ["bash"]

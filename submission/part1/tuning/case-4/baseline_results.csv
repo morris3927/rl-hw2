@@ -1,0 +1,2 @@
+episode,target_x,target_y,target_z,target_yaw_deg,part1_success,time_to_hold,task_a_success,steps,reward,failure,unsafe_no_failure_cost_reward,final_distance,final_heading_error
+0,5.0,3.0,2.0,0.0,True,23.22130815498531,True,300,350.1062258457748,,350.1062258457748,0.17787655724786994,6.00279710325502e-05

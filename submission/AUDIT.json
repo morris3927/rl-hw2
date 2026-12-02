@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "report_pages": 8,
+  "selected_model_sha256": "f7b543e661671bd93e6ddb4db760c1789a3e43ff7ad7ff073733d06ac8de315f",
+  "original_source_hashes_verified": true,
+  "original_source_files_verified": 13,
+  "generated_cache_entries_omitted": 4,
+  "part1_episodes": 20,
+  "primary": {
+    "episodes": 100,
+    "successes": 99,
+    "seed": 70001,
+    "raw_trajectories_verified": true
+  },
+  "iron": {
+    "episodes": 100,
+    "successes": 92,
+    "seed": 90001,
+    "raw_trajectories_verified": true
+  },
+  "iron_matched": {
+    "episodes": 100,
+    "successes": 99,
+    "seed": 70001,
+    "raw_trajectories_verified": true
+  },
+  "iron_additional_seed_smoke": {
+    "episodes": 2,
+    "successes": 2,
+    "seed": 17,
+    "raw_trajectories_verified": true
+  },
+  "notes": [
+    "No submission/upload performed",
+    "Paper and dataset limitations remain disclosed"
+  ],
+  "annotation_update": {
+    "date": "2026-11-23",
+    "python_files": 10,
+    "ast_unchanged": true,
+    "manifest_verified": true,
+    "report_page_check": "PyMuPDF",
+    "evidence": "evidence/comment_annotation_review.json"
+  },
+  "report_revision": {
+    "date": "2026-11-23",
+    "status": "passed",
+    "scope": "Consolidated report wording, title, font and heading revision",
+    "previous_payload_unchanged_except": [
+      "HW2_M144020057_report.pdf",
+      "README.md",
+      "SOURCE_CHANGES.md",
+      "report.tex"
+    ],
+    "code_model_and_raw_experiments_unchanged": true,
+    "report_pages": 8,
+    "displayed_equations_removed": true,
+    "evaluation_command_in_readme": true,
+    "previous_report_sha256": "6673e7ffec6602e05ebc1340b6e98441ff42f42bc954bdabbd038dee8cc2f806",
+    "revised_report_sha256": "fb15c9c06e12bb6d037c2b75f3b0c4beca5091cfd778fe809712060c79e08ed6",
+    "running_headers": false,
+    "footer": "page number only",
+    "bold_only_title_and_headings": true,
+    "title": "Task A — Precision Hover under Disturbance",
+    "chinese_font": "Microsoft JhengHei",
+    "english_font": "Arial",
+    "main_heading_numbering": "Chinese numerals",
+    "appendices_retained": [
+      "A",
+      "B"
+    ],
+    "acknowledgement": "本作業使用 OpenAI Codex 協助程式實作、觀念理解、資料分析、文獻整理。"
+  },
+  "report_layout": {
+    "pages": 8,
+    "running_headers": false,
+    "footer": "page number only",
+    "verified": true,
+    "bold_only_title_and_headings": true,
+    "chinese_font": "Microsoft JhengHei",
+    "english_font": "Arial",
+    "main_heading_numbering": "Chinese numerals"
+  }
+}

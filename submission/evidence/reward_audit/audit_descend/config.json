@@ -1,0 +1,15 @@
+{
+  "episodes": 1,
+  "seed": 51001,
+  "kp": 0.5,
+  "max_speed": 1.0,
+  "goal": [
+    5.0,
+    5.0,
+    3.0,
+    180.0
+  ],
+  "indices": null,
+  "controller": "audit_descend",
+  "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/reward_audit/audit_descend"
+}

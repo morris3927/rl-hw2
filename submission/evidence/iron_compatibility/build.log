@@ -1,0 +1,8 @@
+Starting >>> nsysu_drone_bringup
+Starting >>> nsysu_drone_control
+Starting >>> nsysu_drone_description
+Finished <<< nsysu_drone_description [1.33s]
+Finished <<< nsysu_drone_bringup [2.42s]
+Finished <<< nsysu_drone_control [2.41s]
+
+Summary: 3 packages finished [3.03s]

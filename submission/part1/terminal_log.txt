@@ -1,0 +1,55 @@
+{"episode": 0, "target_x": 5.0, "target_y": 3.0, "target_z": 2.0, "target_yaw_deg": 0.0, "part1_success": true, "time_to_hold": 10.072902250103652, "task_a_success": true, "steps": 300, "reward": 918.5834469486116, "failure": null, "unsafe_no_failure_cost_reward": 918.5834469486116, "final_distance": 0.09438241889240874, "final_heading_error": 7.978753876924927e-05}
+{"episodes": 1, "part1_success_rate": 1.0, "task_a_success_rate": 1.0, "mean_reward": 918.5834469486116}
+
+
+REFERENCE DISTURBANCE: accepted 20-run aggregate
+{
+  "episodes": 20,
+  "success_rate": 0.0,
+  "mean_episode_reward": 504.85148237633837,
+  "part1_success_rate": 1.0
+}
+
+worker-0.log
+{"episode": 0, "target_x": -2.215064360528566, "target_y": -2.513263733323269, "target_z": 2.3465844336152695, "target_yaw_deg": -149.5621755906244, "part1_success": true, "time_to_hold": 7.961193564347923, "task_a_success": false, "steps": 300, "reward": 428.9559378387663, "failure": null, "unsafe_no_failure_cost_reward": 428.9559378387663, "final_distance": 0.17281411061305413, "final_heading_error": -2.8082454250431566}
+{"episode": 8, "target_x": -0.21417663644594587, "target_y": -1.2163891169004746, "target_z": 1.1364726374261382, "target_yaw_deg": -16.965122647905666, "part1_success": true, "time_to_hold": 5.840566890314221, "task_a_success": false, "steps": 300, "reward": 527.2269762273445, "failure": null, "unsafe_no_failure_cost_reward": 527.2269762273445, "final_distance": 0.06242920973043552, "final_heading_error": -0.9751476219254771}
+{"episode": 16, "target_x": 2.540828596269158, "target_y": 0.2750882196317459, "target_z": 2.970761111163088, "target_yaw_deg": 172.5497043089694, "part1_success": true, "time_to_hold": 7.256679893471301, "task_a_success": false, "steps": 300, "reward": 449.3322135011075, "failure": null, "unsafe_no_failure_cost_reward": 449.3322135011075, "final_distance": 0.22075106428990401, "final_heading_error": 3.124083245839156}
+{"episodes": 3, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 468.5050425224061}
+
+worker-1.log
+{"episode": 1, "target_x": 0.679967280113142, "target_y": 4.9180197104563295, "target_z": 1.1034799447685126, "target_yaw_deg": 179.73957456246478, "part1_success": true, "time_to_hold": 9.1661097407341, "task_a_success": false, "steps": 300, "reward": 395.6438647336581, "failure": null, "unsafe_no_failure_cost_reward": 395.6438647336581, "final_distance": 0.1510794179081163, "final_heading_error": 2.948860929453284}
+{"episode": 9, "target_x": -1.3226880865369415, "target_y": 2.435458779302098, "target_z": 2.417272250191188, "target_yaw_deg": 73.08980333011078, "part1_success": true, "time_to_hold": 7.965516985394061, "task_a_success": false, "steps": 300, "reward": 467.9120063527966, "failure": null, "unsafe_no_failure_cost_reward": 467.9120063527966, "final_distance": 0.051709625875369335, "final_heading_error": 0.6027557018889205}
+{"episode": 17, "target_x": 0.8913662542587906, "target_y": -0.1483817535059826, "target_z": 1.5250896008820491, "target_yaw_deg": 107.62950675076826, "part1_success": true, "time_to_hold": 5.345786200836301, "task_a_success": false, "steps": 300, "reward": 515.887538777889, "failure": null, "unsafe_no_failure_cost_reward": 515.887538777889, "final_distance": 0.2211354672693673, "final_heading_error": 1.9917591404028645}
+{"episodes": 3, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 459.81446995478126}
+
+worker-2.log
+{"episode": 2, "target_x": 4.649639333424801, "target_y": -1.1708399657764161, "target_z": 1.1673503934660403, "target_yaw_deg": -41.645824608639145, "part1_success": true, "time_to_hold": 9.164827063679695, "task_a_success": false, "steps": 300, "reward": 431.3171527842389, "failure": null, "unsafe_no_failure_cost_reward": 431.3171527842389, "final_distance": 0.1454220963500425, "final_heading_error": -0.9175358879294411}
+{"episode": 10, "target_x": 1.1097428906299092, "target_y": 3.137586131554256, "target_z": 2.474969716386991, "target_yaw_deg": -20.318351316683227, "part1_success": true, "time_to_hold": 8.461905456148088, "task_a_success": false, "steps": 300, "reward": 464.6918783818986, "failure": null, "unsafe_no_failure_cost_reward": 464.6918783818986, "final_distance": 0.042976455054765245, "final_heading_error": -1.0295616744531468}
+{"episode": 18, "target_x": -0.7777663670094572, "target_y": -1.4116872080030047, "target_z": 2.2842613391784248, "target_yaw_deg": -36.99142802728144, "part1_success": true, "time_to_hold": 6.3495942978188396, "task_a_success": false, "steps": 300, "reward": 506.20284869412217, "failure": null, "unsafe_no_failure_cost_reward": 506.20284869412217, "final_distance": 0.21768044906799497, "final_heading_error": -0.5299181229422265}
+{"episodes": 3, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 467.40395995341987}
+
+worker-3.log
+{"episode": 3, "target_x": 0.21518783196932034, "target_y": 3.8603211401149427, "target_z": 1.091167705331927, "target_yaw_deg": -137.7752473740557, "part1_success": true, "time_to_hold": 7.9575367057695985, "task_a_success": false, "steps": 300, "reward": 432.34867966503856, "failure": null, "unsafe_no_failure_cost_reward": 432.34867966503856, "final_distance": 0.1515577553108371, "final_heading_error": -2.593239941763932}
+{"episode": 11, "target_x": -2.764515026936416, "target_y": 1.5602576515106081, "target_z": 1.0839783684815256, "target_yaw_deg": -3.352717374100328, "part1_success": true, "time_to_hold": 7.5576111217960715, "task_a_success": false, "steps": 300, "reward": 631.447284228285, "failure": null, "unsafe_no_failure_cost_reward": 631.447284228285, "final_distance": 0.05859434633638917, "final_heading_error": -0.7310923510664771}
+{"episode": 19, "target_x": 1.508497105885608, "target_y": 4.884326308944418, "target_z": 1.4519603940181431, "target_yaw_deg": -150.23382444067852, "part1_success": true, "time_to_hold": 9.272912551648915, "task_a_success": false, "steps": 300, "reward": 391.21854449770217, "failure": null, "unsafe_no_failure_cost_reward": 391.21854449770217, "final_distance": 0.22065676721716654, "final_heading_error": -2.51449637085127}
+{"episodes": 3, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 485.00483613034186}
+
+worker-4.log
+{"episode": 4, "target_x": 0.12204647774554545, "target_y": -2.4676385622832564, "target_z": 2.656931835998476, "target_yaw_deg": -162.6889823060369, "part1_success": true, "time_to_hold": 7.45347866229713, "task_a_success": false, "steps": 300, "reward": 439.7511710118269, "failure": null, "unsafe_no_failure_cost_reward": 439.7511710118269, "final_distance": 0.14633981946208002, "final_heading_error": -3.0355907034532743}
+{"episode": 12, "target_x": 4.431047060931915, "target_y": 0.4697136743029713, "target_z": 2.0742013099893484, "target_yaw_deg": 127.4097911732936, "part1_success": true, "time_to_hold": 9.26882201898843, "task_a_success": false, "steps": 300, "reward": 413.2539194668307, "failure": null, "unsafe_no_failure_cost_reward": 413.2539194668307, "final_distance": 0.06234804620062464, "final_heading_error": 1.5445310322473933}
+{"episodes": 2, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 426.5025452393288}
+
+worker-5.log
+{"episode": 5, "target_x": -0.05528149072268729, "target_y": 0.9913883624452682, "target_z": 1.373519453546027, "target_yaw_deg": 48.32587992658439, "part1_success": true, "time_to_hold": 5.542075401172042, "task_a_success": false, "steps": 300, "reward": 530.2716018148883, "failure": null, "unsafe_no_failure_cost_reward": 530.2716018148883, "final_distance": 0.15760773903557096, "final_heading_error": 0.6521209696112154}
+{"episode": 13, "target_x": -2.8695248143718555, "target_y": 1.097261975804921, "target_z": 2.967110449490008, "target_yaw_deg": 14.911059841893973, "part1_success": true, "time_to_hold": 8.466867189854383, "task_a_success": false, "steps": 300, "reward": 819.018221125708, "failure": null, "unsafe_no_failure_cost_reward": 819.018221125708, "final_distance": 0.04169679788323208, "final_heading_error": -0.4136024417532589}
+{"episodes": 2, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 674.6449114702982}
+
+worker-6.log
+{"episode": 6, "target_x": -0.7764391375848927, "target_y": -0.05369002892347652, "target_z": 1.9319841878150619, "target_yaw_deg": 146.51964438582368, "part1_success": true, "time_to_hold": 5.741992888040841, "task_a_success": false, "steps": 300, "reward": 493.2677594993782, "failure": null, "unsafe_no_failure_cost_reward": 493.2677594993782, "final_distance": 0.15093058127949058, "final_heading_error": 2.3627120990664316}
+{"episode": 14, "target_x": 4.761847652593612, "target_y": 0.6349429391215864, "target_z": 1.1984332078980888, "target_yaw_deg": 10.571754545093327, "part1_success": true, "time_to_hold": 9.274040299467742, "task_a_success": false, "steps": 300, "reward": 823.6269786358085, "failure": null, "unsafe_no_failure_cost_reward": 823.6269786358085, "final_distance": 0.061275717226287746, "final_heading_error": -0.49511049014785913}
+{"episodes": 2, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 658.4473690675934}
+
+worker-7.log
+{"episode": 7, "target_x": 2.3762125951866846, "target_y": 4.391033958997419, "target_z": 2.0723209984023674, "target_yaw_deg": 55.30794662031222, "part1_success": true, "time_to_hold": 9.57021955307573, "task_a_success": false, "steps": 300, "reward": 426.78699425288556, "failure": null, "unsafe_no_failure_cost_reward": 426.78699425288556, "final_distance": 0.15902982340079583, "final_heading_error": 0.7774107452049641}
+{"episode": 15, "target_x": 0.7046884150183592, "target_y": 0.6950414777292462, "target_z": 1.5308789601884996, "target_yaw_deg": 82.3841509516103, "part1_success": true, "time_to_hold": 6.052862235344946, "task_a_success": false, "steps": 300, "reward": 508.8680760365944, "failure": null, "unsafe_no_failure_cost_reward": 508.8680760365944, "final_distance": 0.04766491954750764, "final_heading_error": 0.7603442521933332}
+{"episodes": 2, "part1_success_rate": 1.0, "task_a_success_rate": 0.0, "mean_reward": 467.82753514473995}

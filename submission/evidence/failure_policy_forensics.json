@@ -1,0 +1,72 @@
+{
+  "episode": 70,
+  "input_is": "observation after step 1, used for action at step 2",
+  "recorded_next_action": 4,
+  "reconstructed_greedy_action": 4,
+  "heading_frame_position_error": [
+    4.671899892905645,
+    -0.7583287164841004,
+    2.07581514471917
+  ],
+  "command": [
+    -0.6000000238418579,
+    -0.6000000238418579,
+    0.0,
+    0.0
+  ],
+  "commanded_radial_closing_speed_mps": -0.4543407708602616,
+  "q_top5": [
+    {
+      "action": 4,
+      "q": -20.04039764404297,
+      "command": [
+        -0.6000000238418579,
+        -0.6000000238418579,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "action": 8,
+      "q": -20.406063079833984,
+      "command": [
+        -0.6000000238418579,
+        -0.6000000238418579,
+        0.6000000238418579,
+        0.800000011920929
+      ]
+    },
+    {
+      "action": 64,
+      "q": -20.777772903442383,
+      "command": [
+        0.6000000238418579,
+        0.0,
+        -0.6000000238418579,
+        0.0
+      ]
+    },
+    {
+      "action": 3,
+      "q": -21.005388259887695,
+      "command": [
+        -0.6000000238418579,
+        -0.6000000238418579,
+        0.0,
+        -0.800000011920929
+      ]
+    },
+    {
+      "action": 61,
+      "q": -21.033782958984375,
+      "command": [
+        0.6000000238418579,
+        -0.6000000238418579,
+        0.6000000238418579,
+        0.0
+      ]
+    }
+  ],
+  "realized_discounted_future_return": -157.92002590366457,
+  "caveat": "A single realized rollout does not establish statistical Q bias or a unique training cause"
+}

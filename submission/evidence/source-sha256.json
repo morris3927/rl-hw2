@@ -1,0 +1,19 @@
+{
+  "test.py": "38a42e2fb69f5ad9e65a1e4f8928ca8ab93866ad47a2d15cb58b69c008540889",
+  "requirements.txt": "e488e03014c651160e979367003faf571496d113480a686a3816b1aa8dae61c9",
+  "part2/worker.py": "9c2bc1578b910dafdbef82bef4412234060c16168f8ac5bcb57076d7f6840c96",
+  "part2/test.py": "58075c6b62a51b08320dacc8e490b8b585211e232e1a8d20ab6d61eb9fe9b243",
+  "part2/ros_bridge.py": "4adddec0c1adfe1bc729553339a4fe0a05950135b020f13319daae94c68dc559",
+  "part2/test_core.py": "3b9ab8771ce295460645f777975a61d601f4540139f107f661be8d7e8d6bbb05",
+  "part2/agent.py": "20c0d7dbdf92c077f4dab889a24ddd564e7bb49a05b54b70a626a2eff0d050bc",
+  "part2/task.py": "8cc31425f1a2f8ce5c1c1bda0c8af88ac661706f755c53812f3fd24a440ff021",
+  "part2/train.py": "e8cf939596e5bf0c970e16a77db906f4758408f453ccb9635269a24b2445ea2e",
+  "part2/drone_env.py": "26b17407aa0f47d5b89c0a6fd6a862406b92f5ecc1171812aa1f44a406ba5d79",
+  "part2/__pycache__/drone_env.cpython-314.pyc": "37db1de2b7a7f6499989283fd365c4b4ca9287de7dc9a623db61703d1641f72f",
+  "part2/__pycache__/test_core.cpython-314.pyc": "5f730a759ccfbdd5e9479704b2c413735677f66e4d759b76d0b05da616c1a8ca",
+  "part2/__pycache__/agent.cpython-314.pyc": "beb370f4c0987c492924bb2170208071baa395973a0b6d183a252631725d7dfb",
+  "part2/__pycache__/task.cpython-314.pyc": "09f23210fa024719391d1e5e6666aa2709e5479cd06062dc7324f57a8a9f8099",
+  "part2/config/plugin_params.yaml": "c37a22c170db9bd8d0c645a3a2a7732fa2e46afc73302c4ad3443a8946659ef8",
+  "part1/fly_straight.py": "0ebf1a8dc58683ba68b5aca868c5a50ba23bfda5a14469ddde85aa731ae6aabc",
+  "part1/run_baseline.py": "49fb017a0ddc020d870e19d608fa8b8f7bc2362e76758116bd212cdc5ee119c6"
+}

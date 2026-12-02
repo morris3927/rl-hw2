@@ -1,0 +1,9 @@
+{
+  "episodes": 100,
+  "seed": 70001,
+  "ros": "iron",
+  "evaluation": "matched target sequence, parallel",
+  "success_rate": 0.99,
+  "mean_episode_reward": 988.1330783789526,
+  "infrastructure_retry_count": 0
+}

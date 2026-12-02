@@ -1,0 +1,15 @@
+{
+  "episodes": 1,
+  "seed": 31007,
+  "kp": 6.0,
+  "max_speed": 2.0,
+  "goal": [
+    0.0,
+    0.0,
+    1.5,
+    0.0
+  ],
+  "indices": null,
+  "controller": "classical",
+  "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/part1/no_disturbance/case-6"
+}

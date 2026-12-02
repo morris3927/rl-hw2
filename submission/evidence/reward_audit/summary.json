@@ -1,0 +1,22 @@
+{
+  "audit_hover": {
+    "steps": "300",
+    "failure": "",
+    "reward": "-499.37116495993604",
+    "unsafe_no_failure_cost_reward": "-499.37116495993604",
+    "discounted_safe_return": -158.84306190646564,
+    "discounted_unsafe_return": -158.84306190646564
+  },
+  "audit_descend": {
+    "steps": "14",
+    "failure": "out_of_bounds",
+    "reward": "-496.7438560982455",
+    "unsafe_no_failure_cost_reward": "-24.686716033205766",
+    "discounted_safe_return": -437.3735624605857,
+    "discounted_unsafe_return": -23.133497996744964
+  },
+  "early_exit_exploit_demonstrated": true,
+  "comparison_objective": "Discounted return with gamma=0.99, matching the DQN objective",
+  "undiscounted_caveat": "Raw episode sums remain separately recorded. The absorbing failure cost is discounted; it does not guarantee lower undiscounted return for every exit.",
+  "interpretation": "Scripted adversarial reward probe, not a claim that DQN learned it"
+}

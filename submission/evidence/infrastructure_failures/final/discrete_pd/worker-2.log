@@ -1,0 +1,22 @@
+{"episode": 2, "reward": 925.8428545582949, "success": true, "steps": 300, "failure": null, "final_distance": 0.1837316446681778, "heading_error": -0.14638145670464642, "goal": "[0.6672074121283291, 4.407804375084443, 2.684788670163458, -2.0479749596852437]", "running_success_rate": 1.0}
+{"episode": 10, "reward": 921.30766602624, "success": true, "steps": 300, "failure": null, "final_distance": 0.08819780895572985, "heading_error": -0.13295693611115045, "goal": "[0.5025824101405361, 4.2065410918141115, 1.2090636055616752, -1.3714193847061913]", "running_success_rate": 1.0}
+{"episode": 18, "reward": 1098.0970937373672, "success": true, "steps": 300, "failure": null, "final_distance": 0.20434292634498077, "heading_error": -0.022962282988689964, "goal": "[1.4540513800810544, 0.866147302339443, 1.1153407740543015, 2.295808655947793]", "running_success_rate": 1.0}
+{"episode": 26, "reward": 963.1930297346065, "success": true, "steps": 300, "failure": null, "final_distance": 0.18475529776715965, "heading_error": -0.14498408469470547, "goal": "[-2.8724409688748844, -2.8251266786933957, 2.153364747828233, -2.4477447374677137]", "running_success_rate": 1.0}
+{"episode": 34, "reward": 1022.1990976098089, "success": true, "steps": 300, "failure": null, "final_distance": 0.12289123001887388, "heading_error": -0.01480587741556949, "goal": "[2.1921362600214245, 3.0089667417595782, 2.1661675968633185, 0.04593189223564442]", "running_success_rate": 1.0}
+{"episode": 42, "reward": 908.7783212801862, "success": true, "steps": 300, "failure": null, "final_distance": 0.16469781324953367, "heading_error": 0.12270992379234613, "goal": "[-2.6554326643679707, 4.668758505762664, 1.317242226829747, 1.1673079271338551]", "running_success_rate": 1.0}
+{"episode": 50, "reward": 1066.6213863495318, "success": true, "steps": 300, "failure": null, "final_distance": 0.07025808161195371, "heading_error": -0.09380833663024157, "goal": "[-2.145511599259092, 1.5049877352965497, 2.7517903413567417, 2.6877744075194308]", "running_success_rate": 1.0}
+Traceback (most recent call last):
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/test.py", line 95, in <module>
+    main()
+    ~~~~^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/test.py", line 65, in main
+    obs, value, terminated, truncated, info = env.step(action)
+                                              ~~~~~~~~^^^^^^^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/drone_env.py", line 51, in step
+    return self.step_command(ACTIONS[int(action)])
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/drone_env.py", line 59, in step_command
+    duration = self.bridge.control_step(command)
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/ros_bridge.py", line 105, in control_step
+    raise RuntimeError('Stale pose or odometry; simulator may have stopped')
+RuntimeError: Stale pose or odometry; simulator may have stopped

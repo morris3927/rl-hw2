@@ -1,0 +1,41 @@
+{
+  "1.0": {
+    "rl": {
+      "episodes": 100,
+      "success_rate": 0.99,
+      "mean_episode_reward": 992.4660005921958
+    },
+    "classical": {
+      "episodes": 100,
+      "success_rate": 0.06,
+      "mean_episode_reward": 492.50422351548957,
+      "part1_success_rate": 1.0
+    }
+  },
+  "0.5": {
+    "rl": {
+      "episodes": 100,
+      "success_rate": 0.99,
+      "mean_episode_reward": 990.7548542411097
+    },
+    "classical": {
+      "episodes": 100,
+      "success_rate": 0.05,
+      "mean_episode_reward": 494.18932842571894,
+      "part1_success_rate": 1.0
+    }
+  },
+  "2.0": {
+    "rl": {
+      "episodes": 100,
+      "success_rate": 0.97,
+      "mean_episode_reward": 952.9838370222766
+    },
+    "classical": {
+      "episodes": 100,
+      "success_rate": 0.02,
+      "mean_episode_reward": 312.28870471367793,
+      "part1_success_rate": 0.93
+    }
+  }
+}

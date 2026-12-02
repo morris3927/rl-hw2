@@ -1,0 +1,18 @@
+{
+  "environments": 8,
+  "device": "cuda:0",
+  "training_seeds": [1101, 2202, 3303],
+  "algorithms": ["double", "dqn"],
+  "matched_training_steps": [20000, 100000, 300000],
+  "extension_steps": [600000, 1000000],
+  "extension_min_success": 0.7,
+  "validation_episodes": 20,
+  "validation_seed": 60001,
+  "final_episodes": 100,
+  "final_seed": 70001,
+  "part1_episodes": 20,
+  "part1_seed": 40001,
+  "checkpoint_every": 5000,
+  "maximum_retries": 2,
+  "minimum_free_disk_gb": 20
+}

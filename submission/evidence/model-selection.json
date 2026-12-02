@@ -1,0 +1,314 @@
+[
+  {
+    "algorithm": "double",
+    "seed": 1101,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 0.95,
+        "mean_episode_reward": 904.9449533663998
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-20000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-20000/attempt-0/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-20000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -171.16283653561672
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.05,
+          "mean_episode_reward": 264.9430907543634
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.95,
+          "mean_episode_reward": 904.9449533663998
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-1101/step-300000/attempt-0"
+  },
+  {
+    "algorithm": "dqn",
+    "seed": 1101,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 0.9,
+        "mean_episode_reward": 830.5131636750287
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-20000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-20000/attempt-0/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-20000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -228.0829521797951
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": 134.41556518526636
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.9,
+          "mean_episode_reward": 830.5131636750287
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-1101/step-300000/attempt-0"
+  },
+  {
+    "algorithm": "double",
+    "seed": 2202,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 1.0,
+        "mean_episode_reward": 994.2943858285146
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-20000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-20000/attempt-0/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-20000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -190.4750886380937
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.55,
+          "mean_episode_reward": 763.3520796243308
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 1.0,
+          "mean_episode_reward": 994.2943858285146
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-2202/step-300000/attempt-0"
+  },
+  {
+    "algorithm": "dqn",
+    "seed": 2202,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 1.0,
+        "mean_episode_reward": 1013.2987292910457
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-20000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-20000/attempt-0/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-20000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -123.2072476553105
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.55,
+          "mean_episode_reward": 382.1386441843344
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 1.0,
+          "mean_episode_reward": 1013.2987292910457
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-2202/step-300000/attempt-0"
+  },
+  {
+    "algorithm": "double",
+    "seed": 3303,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 1.0,
+        "mean_episode_reward": 1005.9127522048742
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-20000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-20000/attempt-0/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-20000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -183.2601755340494
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": 316.3510534973779
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 1.0,
+          "mean_episode_reward": 1005.9127522048742
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/double-seed-3303/step-300000/attempt-1"
+  },
+  {
+    "algorithm": "dqn",
+    "seed": 3303,
+    "best": {
+      "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0/models/final.pth",
+      "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0/models/resume.pth",
+      "steps": 300000,
+      "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0",
+      "validation": {
+        "episodes": 20,
+        "success_rate": 0.9,
+        "mean_episode_reward": 858.2328675069454
+      }
+    },
+    "candidates": [
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-20000/attempt-1/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-20000/attempt-1/models/resume.pth",
+        "steps": 20000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-20000/attempt-1",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.0,
+          "mean_episode_reward": -307.8871384871388
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-100000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-100000/attempt-0/models/resume.pth",
+        "steps": 100000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-100000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.45,
+          "mean_episode_reward": 271.74547301580947
+        }
+      },
+      {
+        "model": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0/models/final.pth",
+        "resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0/models/resume.pth",
+        "steps": 300000,
+        "output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0",
+        "validation": {
+          "episodes": 20,
+          "success_rate": 0.9,
+          "mean_episode_reward": 858.2328675069454
+        }
+      }
+    ],
+    "latest_resume": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0/models/resume.pth",
+    "latest_output": "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/training/dqn-seed-3303/step-300000/attempt-0"
+  }
+]

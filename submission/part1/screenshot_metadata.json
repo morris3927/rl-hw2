@@ -1,0 +1,12 @@
+{
+  "kind": "actual Gazebo GUI capture",
+  "display": ":188",
+  "target": [
+    5,
+    3,
+    2
+  ],
+  "target_marker": "visual-only sphere, no collision geometry",
+  "controller": "starter P law",
+  "headless_simulator": true
+}

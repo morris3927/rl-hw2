@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/train.py", line 176, in <module>
+    main()
+    ~~~~^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/train.py", line 80, in main
+    raise RuntimeError(f'Collector {i}: {result}')
+RuntimeError: Collector 0: Traceback (most recent call last):
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/worker.py", line 19, in worker
+    result = env.reset(seed=seed if first else None)
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/drone_env.py", line 36, in reset
+    reset_info = self.bridge.official_reset()
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/ros_bridge.py", line 80, in official_reset
+    self.wait(lambda: self.state == 0, 15, 'Landing did not reach state 0')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REMOTE_WORKSPACE>/runs/campaign-20261111-113557/source/part2/ros_bridge.py", line 53, in wait
+    raise TimeoutError(message)
+TimeoutError: Landing did not reach state 0
+

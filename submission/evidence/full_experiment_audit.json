@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "datasets": [
+    {
+      "dataset": "final/dqn-seed-2202",
+      "episodes": 100,
+      "task_a_successes": 98,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/double-seed-1101",
+      "episodes": 100,
+      "task_a_successes": 93,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/dqn-seed-1101",
+      "episodes": 100,
+      "task_a_successes": 92,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/double-seed-2202",
+      "episodes": 100,
+      "task_a_successes": 96,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/classical",
+      "episodes": 100,
+      "task_a_successes": 6,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/double-seed-3303",
+      "episodes": 100,
+      "task_a_successes": 98,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/dqn-seed-3303",
+      "episodes": 100,
+      "task_a_successes": 88,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/discrete_pd",
+      "episodes": 100,
+      "task_a_successes": 100,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "final/primary",
+      "episodes": 100,
+      "task_a_successes": 99,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "sweep/0.5/classical",
+      "episodes": 100,
+      "task_a_successes": 5,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "sweep/0.5/rl",
+      "episodes": 100,
+      "task_a_successes": 99,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "sweep/2.0/classical",
+      "episodes": 100,
+      "task_a_successes": 2,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "sweep/2.0/rl",
+      "episodes": 100,
+      "task_a_successes": 97,
+      "goals_geometry_waits_scores_verified": true
+    },
+    {
+      "dataset": "part1/reference_20",
+      "episodes": 20,
+      "task_a_successes": 0,
+      "goals_geometry_waits_scores_verified": true
+    }
+  ],
+  "total_episodes": 1320
+}

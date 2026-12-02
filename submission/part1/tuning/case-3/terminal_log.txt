@@ -1,0 +1,2 @@
+{"episode": 0, "target_x": 6.0, "target_y": -3.0, "target_z": 2.0, "target_yaw_deg": 0.0, "part1_success": true, "time_to_hold": 10.983416547998786, "task_a_success": true, "steps": 300, "reward": 871.878418294397, "failure": null, "unsafe_no_failure_cost_reward": 871.878418294397, "final_distance": 0.09795313236082438, "final_heading_error": 0.0002179088645521965}
+{"episodes": 1, "part1_success_rate": 1.0, "task_a_success_rate": 1.0, "mean_reward": 871.878418294397}
